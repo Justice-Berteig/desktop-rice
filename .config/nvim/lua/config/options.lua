@@ -41,12 +41,12 @@ vim.opt.inccommand = "split"
 
 -- Diagnostic settings
 vim.diagnostic.config({
-  virtual_lines = {
-    current_line = true
-  }
+    virtual_lines = {
+        current_line = true
+    }
 })
 
 -- Synch OS and Neovim clipboards
 vim.schedule(function()
-  vim.o.clipboard = "unnamedplus"
+    vim.o.clipboard = "unnamedplus"
 end)
